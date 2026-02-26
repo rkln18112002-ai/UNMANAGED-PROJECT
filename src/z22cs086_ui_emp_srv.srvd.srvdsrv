@@ -1,0 +1,4 @@
+@EndUserText.label: 'Employee Service Definition'
+define service Z22CS086_UI_EMP_SRV {
+  expose Z22CS086_C_EMP as EMP;
+}
